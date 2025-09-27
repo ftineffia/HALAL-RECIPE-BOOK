@@ -1,0 +1,106 @@
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+button {
+  width: 100px;
+  height: 40px;
+  background-color: #ffbaca;
+  border: none;
+  border-radius: 10px;
+  box-shadow: rgb(69, 13, 13) 2px 2px 5px;
+}
+
+button:hover {
+  background-color: #ed8989;
+  cursor: pointer;
+  color: white;
+}
+
+.Random-food-pictures {
+  display: flex;              /* susun gambar dalam row */
+  overflow-x: auto;           /* enable scroll kiri kanan */
+  scroll-behavior: smooth;    /* scroll jadi smooth */
+  gap: 10px;                  /* jarak antara gambar */
+  padding: 10px;
+  white-space: nowrap; 
+}
+.Random-food-pictures::-webkit-scrollbar {
+  display: none;
+}
+
+
+.recipe-card {
+  flex: 1 1 300px; 
+  border: 1px solid #bbffb3;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: rgba(255, 253, 235, 0.337);
+  margin-bottom: 20px;
+  margin-top: 20px;
+  list-style: inside;
+  text-align: left;
+  margin: 0 auto;    /* center secara horizontal */
+  max-width: 1000px;
+
+}
+
+body {
+  background: linear-gradient(to bottom, #cdbefe, #ffa1bf);
+  text-align: center;
+}
+
+h1 {
+  color: rgb(102, 54, 75);
+  font-family: Luminari;
+  border: 1px solid rgb(0, 183, 107);
+  border-radius: 10px;
+  background-color: rgba(255, 254, 245, 0.412);
+}
+
+img {
+  border-radius: 10px;
+  flex-wrap: wrap;
+  align-items: baseline;
+  box-shadow: 2px 2px 10px grey ;
+}
+
+p {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  font-size: 18px;
+  color: darkgreen;
+  max-width: 1000px;
+  margin: 0 auto;    /* center secara horizontal */
+  padding: 20px;     /* kasi ruang tepi */
+}
+
+li {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: 18px;
+  color: darkgreen;
+  max-width: 1000px;
+  margin: 0 auto;    /* center secara horizontal */
+}
+
+h3 {
+  text-align: left;
+  font-size: 18px;
+  color: rgb(0, 0, 0);
+  max-width: 1000px;
+  margin: 0 auto;    /* center secara horizontal */
+}
+
+.footer {
+  background-color: rgba(255, 254, 245, 0.412);
+  padding: 10px 0;
+  margin-top: 20px;
+}
+#buttontogoup {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
